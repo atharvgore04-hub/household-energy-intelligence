@@ -26,10 +26,14 @@ flowchart TD
 
 Task A and B use different feature availability; compare models within each task. Locked configurations were validation-selected, not independent test results. Figures are from original saved notebook outputs.
 
+## Execution verification
+
+Corrected notebook (778a96a) completed local execution with zero errors using Python 3.11 and checksum-verified UCI data. Phase 4 recorded 96 PASS, 0 FAIL and 3 BLOCKED checks: two missing historical replay tables and the unavailable original pre-test lock/approval. Reserved test rows were not evaluated. Historical metrics above are not newly verified test results.
+
 ## Reproduce
 
 Install dependencies with `python -m pip install -r requirements.txt`. Obtain the [UCI Appliances Energy Prediction dataset](https://archive.ics.uci.edu/dataset/374/appliances+energy+prediction) and place `energydata_complete.csv` in `data/`. The notebook checks the dataset checksum. Open [household_energy.ipynb](household_energy.ipynb) from the repository root.
 
 ## Limitations
 
-Temporal dependence, distribution shift and feature availability constrain interpretation. This is an academic experiment, not a deployed energy management system. Outputs were cleared for privacy; end-to-end execution has not been independently tested.
+Temporal dependence, distribution shift and feature availability constrain interpretation. This is an academic experiment, not a deployed energy management system. Published notebook outputs are cleared for privacy.
